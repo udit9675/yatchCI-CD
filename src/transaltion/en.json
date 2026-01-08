@@ -1,0 +1,106 @@
+{
+	"noUser": "No user found",
+	"noData": "No Data found",
+	"serverError": "Somethings wents wrong! Please try again!",
+	"denied": "Access Denied",
+	"users": {
+		"login": "LogIn Successfully",
+		"wrongPassword": "Password is incorrect",
+		"mailNotVerified": "Email is not verified",
+		"mailAlready": "Email already registerd",
+		"mailNotRegis": "Email is not registerd",
+		"sendOtp": "OTP sent to your registerd mail",
+		"otpNotMatch": "OTP not matched",
+		"otpExp": "OTP expired!",
+		"incorrectCurrentPass": "Current password is incorrect",
+		"changPassword": "Password change successfully",
+		"passwordUpdate": "Password update Successfully",
+		"create": "User created successfully",
+		"update": "User update successfully",
+		"delete": "User deleted successfully",
+		"inActive": "User Inactive successfully",
+		"active": "User Active successfully"
+	},
+	"staffs": {
+		"create": "Staff created successfully",
+		"update": "Staff update successfully",
+		"delete": "Staff deleted successfully",
+		"active": "Staff Active successfully",
+		"inActive": "Staff Inactive successfully"
+	},
+	"roles": {
+		"create": "Role created successfully",
+		"update": "Role update successfully",
+		"delete": "Role deleted successfully",
+		"active": "Role Active successfully",
+		"inActive": "Role Inactive successfully"
+	},
+	"departments": {
+		"create": "Department created successfully",
+		"update": "Department update successfully",
+		"delete": "Department deleted successfully",
+		"active": "Department Active successfully",
+		"inActive": "Department Inactive successfully"
+	},
+	"yachtOwners": {
+		"create": "Yacht Owner created successfully",
+		"update": "Yacht Owner update successfully",
+		"delete": "Yacht Owner deleted successfully",
+		"active": "Yacht Owner Active successfully",
+		"inActive": "Yacht Owner Inactive successfully"
+	},
+	"locations": {
+		"create": "Location created successfully",
+		"update": "Location update successfully",
+		"delete": "Location deleted successfully",
+		"inActive": "Location Inactive successfully",
+		"active": "Location Active successfully",
+		"assign": "Location assigned successfully"
+	},
+	"services": {
+		"create": "Service created successfully",
+		"update": "Service update successfully",
+		"delete": "Service deleted successfully",
+		"inActive": "Service Inactive successfully",
+		"active": "Service Active successfully"
+	},
+	"serviceRequests": {
+		"create": "Service Request created successfully",
+		"update": "Service Request update successfully",
+		"delete": "Service Request deleted successfully",
+		"inActive": "Service Request Inactive successfully",
+		"active": "Service Request Active successfully",
+		"assignRequired": "ServiceRequestId and staffId is required",
+		"assign": "Service Request assign successfully",
+		"unAssign": "Service Request un-assign successfully"
+	},
+	"support": {
+		"create": "Support created successfully",
+		"alreadyexists": "Support already exists",
+		"close": "Support status is already closed",
+		"update": "Support update successfully",
+		"deleted": "Support deleted successfully",
+		"active": "Support Active successfully",
+		"inActive": "Support Inactive successfully"
+	},
+	"notification": {
+		"create": "Notification created successfully",
+		"update": "Notification update successfully",
+		"deleted": "Notification deleted successfully",
+		"active": "Notification Active successfully",
+		"inActive": "Notification Inactive successfully",
+		"readNotification": "Notification read successfully"
+	},
+	"userFcmToken": {
+		"create": "User fcm token created successfully",
+		"update": "User fcm token update successfully",
+		"deleted": "User fcm token deleted successfully",
+		"active": "User fcm token Active successfully",
+		"inActive": "User fcm token Inactive successfully"
+	},
+	"Chat": {
+		"create": "Chat created successfully",
+		"deleted": "Chat deleted successfully",
+		"allUserChatRoom": "All user chat romm"
+	}
+}

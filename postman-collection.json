@@ -1,0 +1,1093 @@
+{
+	"info": {
+		"_postman_id": "ba7f43f4-9f01-4d0a-8680-f37ee50b95b2",
+		"name": "yatch-booking",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "34134420"
+	},
+	"item": [
+		{
+			"name": "role",
+			"item": [
+				{
+					"name": "createRole",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiZW1haWwiOiJhYmNkQGdtYWlsLmNvbSIsImlhdCI6MTcxMzI3MDk3MCwiZXhwIjoxNzEzMzU3MzcwfQ.dB1umpiBxE32xcqv46KUM5N3tTxbU_bnO03aFk7jw5s"
+							}
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"roleName\":\"adm\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/role"
+					},
+					"response": []
+				},
+				{
+					"name": "getRole",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/role/1"
+					},
+					"response": []
+				},
+				{
+					"name": "updateRole",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"roleName\":\"SuperAdmin\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/role/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getRoles",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/role"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteRole",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/role/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "users",
+			"item": [
+				{
+					"name": "createUser",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "firstName",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "lastName",
+									"value": "super",
+									"type": "text"
+								},
+								{
+									"key": "dateOfBirth",
+									"value": "2024-02-05",
+									"type": "text"
+								},
+								{
+									"key": "phoneNumber",
+									"value": "1234567890",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "admin1@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "admin@12345",
+									"type": "text"
+								},
+								{
+									"key": "avatar",
+									"type": "file",
+									"src": "/C:/Users/GDS/Desktop/Capture.PNG"
+								}
+							]
+						},
+						"url": "{{base_url}}/users/"
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"admin@gmail.com\",\r\n    \"password\":\"admin@12345\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/users/login"
+					},
+					"response": []
+				},
+				{
+					"name": "sendOtp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abcd@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/users/send-otp"
+					},
+					"response": []
+				},
+				{
+					"name": "verifyOtp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abcd@gmail.com\",\r\n    \"otp\":\"655971\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/users/verify-otp"
+					},
+					"response": []
+				},
+				{
+					"name": "changePassword",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abcd@gmail.com\",\r\n    \"password\":\"pqrs\",\r\n    \"otp\":\"655971\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/users/change-password"
+					},
+					"response": []
+				},
+				{
+					"name": "getUser",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/users/2"
+					},
+					"response": []
+				},
+				{
+					"name": "updateUser",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "firstName",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "lastName",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "admin@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "admin",
+									"type": "text"
+								},
+								{
+									"key": "photo",
+									"type": "file",
+									"src": "/C:/Users/GDS/Downloads/favicon-ui.png"
+								}
+							]
+						},
+						"url": "{{base_url}}/users/4"
+					},
+					"response": []
+				},
+				{
+					"name": "getUsers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/users"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteUser",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/users/9"
+					},
+					"response": []
+				},
+				{
+					"name": "me",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": {
+								"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NCwiZW1haWwiOiJhZG1pbkBnbWFpbC5jb20iLCJpYXQiOjE3MTMzNTUwNzYsImV4cCI6MTcxMzQ0MTQ3Nn0.orIhYg4o6i0ruB9St993MUeELGifuPIwfh8n8f6-Yg4"
+							}
+						},
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/users/me"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "customer",
+			"item": [
+				{
+					"name": "createCustomer",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "firstName",
+									"value": "raman",
+									"type": "text"
+								},
+								{
+									"key": "lastName",
+									"value": "kumar",
+									"type": "text"
+								},
+								{
+									"key": "dob",
+									"value": "2024-02-05",
+									"type": "text"
+								},
+								{
+									"key": "phone",
+									"value": "1234567890",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "raman@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "raman",
+									"type": "text"
+								},
+								{
+									"key": "photo",
+									"type": "file",
+									"src": "/C:/Users/GDS/Downloads/logo-black.png"
+								}
+							]
+						},
+						"url": "{{base_url}}/customer"
+					},
+					"response": []
+				},
+				{
+					"name": "updateCustomer",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "firstName",
+									"value": "ba",
+									"type": "text"
+								},
+								{
+									"key": "lastName",
+									"value": "cd",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "abcd@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "abcd@12345",
+									"type": "text"
+								},
+								{
+									"key": "photo",
+									"type": "file",
+									"src": "/C:/Users/GDS/Downloads/favicon-ui.png"
+								}
+							]
+						},
+						"url": "{{base_url}}/customer/4"
+					},
+					"response": []
+				},
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abcd@gmail.com\",\r\n    \"password\":\"abcd@12345\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/customer/login"
+					},
+					"response": []
+				},
+				{
+					"name": "sendOtp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abc@gmail.com\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/customer/send-otp"
+					},
+					"response": []
+				},
+				{
+					"name": "verifyOtp",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abc@gmail.com\",\r\n    \"otp\":\"726181\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/customer/verify-otp"
+					},
+					"response": []
+				},
+				{
+					"name": "changePassword",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"abc@gmail.com\",\r\n    \"password\":\"pqrs\",\r\n    \"otp\":\"726181\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/customer/change-password"
+					},
+					"response": []
+				},
+				{
+					"name": "getCustomer",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/customer/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getCustomers",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/customer"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteCustomer",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/customer/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "address",
+			"item": [
+				{
+					"name": "createAddress",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"address\":\"noida\",\r\n    \"country\":\"india\",\r\n    \"state\":\"up\",\r\n    \"city\":\"noida\",\r\n    \"pincode\":123456,\r\n    \"userId\":1\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/address/"
+					},
+					"response": []
+				},
+				{
+					"name": "getAddress",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/address/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getAddresses",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/address/"
+					},
+					"response": []
+				},
+				{
+					"name": "updateAddress",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"city\":\"abc\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/address/1"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteAddress",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/address/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "serviceCategory",
+			"item": [
+				{
+					"name": "createServiceCategory",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "category",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/GDS/Downloads/favicon-ui.png"
+								},
+								{
+									"key": "slug",
+									"value": "category-1",
+									"type": "text"
+								},
+								{
+									"key": "notes",
+									"value": "this is category one",
+									"type": "text"
+								}
+							]
+						},
+						"url": "{{base_url}}/service-category"
+					},
+					"response": []
+				},
+				{
+					"name": "updateServiceCategory",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "category2",
+									"type": "text"
+								},
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/C:/Users/GDS/Downloads/favicon-ui.png"
+								},
+								{
+									"key": "slug",
+									"value": "category-2",
+									"type": "text"
+								},
+								{
+									"key": "notes",
+									"value": "this is category2",
+									"type": "text"
+								}
+							]
+						},
+						"url": "{{base_url}}/service-category/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getServiceCategory",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/service-category/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getServiceCategories",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/service-category"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteServiceCategory",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/service-category/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "services",
+			"item": [
+				{
+					"name": "createService",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"service1\",\r\n    \"categoryId\":2,\r\n    \"tag\":\"service\",\r\n    \"slug\":\"service-1\",\r\n    \"metaTitle\":\"title1\",\r\n    \"metaDescription\":\"this is service 1\",\r\n    \"metaKeyword\":\"service1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/services"
+					},
+					"response": []
+				},
+				{
+					"name": "updateService",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"slug\":\"a-b-c\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/services/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getService",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/services/2"
+					},
+					"response": []
+				},
+				{
+					"name": "getServices",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/services"
+					},
+					"response": []
+				},
+				{
+					"name": "getServiceBySlug",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/services/slug/a-b-c"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteService",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/services/2"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "region",
+			"item": [
+				{
+					"name": "createRegion",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"regionName\":\"region1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/region"
+					},
+					"response": []
+				},
+				{
+					"name": "getRegion",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/region/1"
+					},
+					"response": []
+				},
+				{
+					"name": "updateRegion",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"regionName\":\"region-a\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/region/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getRegions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/region"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteRegion",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/region/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "country",
+			"item": [
+				{
+					"name": "createCountry",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"countryName\":\"country1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/country"
+					},
+					"response": []
+				},
+				{
+					"name": "getCountry",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/country/1"
+					},
+					"response": []
+				},
+				{
+					"name": "updateCountry",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"countryName\":\"city-a\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/country/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getCountries",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/country"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteCountry",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/country/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "city",
+			"item": [
+				{
+					"name": "createCity",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"cityName\":\"city1\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/city"
+					},
+					"response": []
+				},
+				{
+					"name": "getCity",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/city/1"
+					},
+					"response": []
+				},
+				{
+					"name": "updateCity",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"cityName\":\"city-a\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/city/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getCities",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/city"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteCity",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/city/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "location",
+			"item": [
+				{
+					"name": "createLocation",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"locationName\":\"location1\",\r\n    \"regionId\":1,\r\n    \"countryId\":1,\r\n    \"cityId\":1,\r\n    \"addressLine1\":\"address1\",\r\n    \"addressLine2\":\"address2\",\r\n    \"email\":\"admin@gmail.com\",\r\n    \"phoneNumber\":\"1234567890\",\r\n    \"latitude\":\"190\",\r\n    \"longitude\":\"120\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/locations"
+					},
+					"response": []
+				},
+				{
+					"name": "getLocationById",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/locations/1"
+					},
+					"response": []
+				},
+				{
+					"name": "updateLocation",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"latitude\":200\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": "{{base_url}}/locations/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getAllLocations",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/locations"
+					},
+					"response": []
+				},
+				{
+					"name": "getLocationsByRegionId",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/locations/region/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getLocationsByCountryId",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/locations/country/1"
+					},
+					"response": []
+				},
+				{
+					"name": "getLocationsByCityId",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": "{{base_url}}/locations/city/1"
+					},
+					"response": []
+				},
+				{
+					"name": "deleteLocation",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": "{{base_url}}/locations/1"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "yatchOwner",
+			"item": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8085/api",
+			"type": "string"
+		}
+	]
+}

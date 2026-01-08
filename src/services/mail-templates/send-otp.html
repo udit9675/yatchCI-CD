@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yatchon</title>
+  <link rel="stylesheet" href="./assets/welcome.css" />
+  <script src="http://yachton.devshs.com/_next/image/?url=%2Fimages%2FYatchon-Logo.png&w=256&q=75"
+    crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 10;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter var", Roboto, Helvetica, Arial, sans-serif;
+      letter-spacing: 1px;
+    }
+
+    .container {
+      width: 100%;
+      /* background-color: #f2f2f2; */
+    }
+
+    .container .header {
+      width: 100%;
+      padding: 20px 0 30px 0;
+      background-color: #f2f2f2;
+      z-index: 0;
+    }
+
+    .container .header .logo-img {
+      margin: auto;
+      margin-bottom: 20px;
+      margin-top: 10px;
+      width: 120px;
+      height: 60px;
+    }
+
+    .container .header .logo-img img {
+      width: 100%;
+      height: 100%;
+    }
+
+    .container .box {
+      width: 80%;
+      margin: auto;
+      padding: 5% 5%;
+      background-color: rgb(255, 255, 255);
+      z-index: 1;
+      margin-top: -50px;
+    }
+
+    .container .box div {
+      margin: 10px 0;
+    }
+
+    @media (max-width: 576px) {
+      .container .box {
+        width: 100%;
+        padding: 2% 4%;
+      }
+    }
+
+    .container .footer {
+      width: 80%;
+      margin: auto;
+      padding: 2% 5% 1%;
+    }
+
+    .container .footer .powered-by {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+    }
+
+    @media (max-width: 576px) {
+      .container .footer {
+        width: 100%;
+        padding: 2% 4%;
+      }
+    }
+
+    /*# sourceMappingURL=welcome.css.map */
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo-img">
+        <img src="http://yachton.devshs.com/_next/image/?url=%2Fimages%2FYatchon-Logo.png&w=256&q=75" alt="Logo" />
+      </div>
+    </div>
+      {{#if firstName}}
+      <p>
+        Dear, <strong style="color:rgb(240,125,0);">{{firstName}}!</strong> {{/if}}
+      </p>
+      {{#if registration}}
+      <div style="
+            font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+            line-height: 26px;
+            font-size: 16px;
+            color: #333;
+            font-weight: bold;
+            display: block;
+            width: 100%;
+
+
+            
+            margin-bottom: 15px;
+          ">
+        Thanks For Registration <strong>YatchOn</strong> {{/if}}
+      </div>
+      {{#if otpCode}}
+      <p>Thank you for choosing yatchOn! To ensure the security of your account, please use the following One-Time
+        Password (OTP) for account verification:</p>
+      <p>OTP: <span style="color: #ab0008;"></span></p>
+      
+      <div style="
+                                    font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+                                    line-height: 28px;
+                                    font-size: 18px;
+                                    color:#ab0008;
+                                    font-weight: bold;
+                                    display: block;
+                                    width: 100%;
+                                    margin-bottom: 15px;
+                                  ">
+        <strong>{{otpCode}}.</strong> {{/if}}
+      </div>
+      {{#if registrationByAdmin}}
+      <div style="
+                  font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+                  line-height: 26px;
+                  font-size: 16px;
+                  color: #333;
+                  font-weight: bold;
+                  display: block;
+                  width: 100%;
+                  margin-bottom: 15px;
+                ">
+         <strong>Thanks For Registration Yacht Owner</strong> 
+          <p style="word-spacing: 1px;letter-spacing: .5px;"><b>Email - <span style="color: red;">{{emailAddress}}</span></b></p>
+          <p style="word-spacing: 1px;letter-spacing: .5px;"><b>Password - <span style="color: red;">{{userPassword}}</span></b>
+          </p>
+          <p style="word-spacing: 1px;letter-spacing: .5px;"><b>Now You can login on App</b></p>
+          <p style="word-spacing: 1px;letter-spacing: .5px;"><b style="color: red;"><a href="#">Click here for login</a></b></p>{{/if}}
+      </div>
+      {{#if registrationByYachtOwner}}
+      <div style="
+                  font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+                  line-height: 26px;
+                  font-size: 16px;
+                  color: #333;
+                  font-weight: bold;
+                  display: block;
+                  width: 100%;
+                  margin-bottom: 15px;
+                ">
+         <strong>Your registration submit successfully</strong> 
+        <p>Thank you for choosing yatchOn! To ensure the security of your account, please use the following One-Time
+          Password (OTP) for account verification:</p>
+        <p>OTP: <span style="color: #ab0008;"></span></p>
+        
+        <div style="
+                                      font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+                                      line-height: 28px;
+                                      font-size: 18px;
+                                      color:#ab0008;
+                                      font-weight: bold;
+                                      display: block;
+                                      width: 100%;
+                                      margin-bottom: 15px;
+                                    ">
+          <strong>{{otpCodeNumber}}.</strong>
+        </div>{{/if}}
+      </div>
+        {{#if RegistationByGoogle}}
+        <div class="main-con">
+          <p>Your Registration with google is Successfully</p>
+          <p>Here is your credentials:-</p>
+          <p><b style="color:black;">Email -</b> <b style="color: rgb(240,125,0);">{{emailAddress}}</b></p>
+          <p><b style="color: black">Your password is - <b style="color: rgb(240,125,0);">{{userPassword}}</b></b></p>
+          <div style="
+                                              font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+                                              line-height: 28px;
+                                              font-size: 18px;
+                                              color:#ab0008;
+                                              font-weight: bold;
+                                              display: block;
+                                              width: 100%;
+                                              margin-bottom: 15px;
+                                            ">
+            <a href="#">Click for Login</a> {{/if}}
+          </div>
+        {{#if logInWithAppleToken}}
+        <div class="main-con">
+          <p>Your Registration with Apple is Successfully</p>
+          <p>Here is your credentials:-</p>
+          <p><b style="color:black;">Email -</b> <b style="color: rgb(240,125,0);">{{emailAddress}}</b></p>
+          <p><b style="color: black">Your password is - <b style="color: rgb(240,125,0);">{{userPassword}}</b></b></p>
+          <div style="
+                                              font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+                                              line-height: 28px;
+                                              font-size: 18px;
+                                              color:#ab0008;
+                                              font-weight: bold;
+                                              display: block;
+                                              width: 100%;
+                                              margin-bottom: 15px;
+                                            ">
+            <a href="#">Click for Login</a> {{/if}}
+          </div>
+      {{#if changePassword }}
+      <div style="
+            font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+            line-height: 28px;
+            font-size: 18px;
+            color: #333;
+            font-weight: bold;
+            display: block;
+            width: 100%;
+            margin-bottom: 15px;
+          ">
+        <strong>your password change successfully</strong>! {{/if}}
+      </div>
+      {{#if forgetPassword}}
+      <div style="
+            font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+            line-height: 26px;
+            font-size: 16px;
+            color: #333;
+            font-weight: bold;
+            display: block;
+            width: 100%;
+            margin-bottom: 15px;
+          ">
+        <span><b>your password change successfully.</b></span><br><br>
+        Your email <strong>{{emailAddress}}.</strong> and yours new password
+        are <strong>{{userPassword}}.</strong>{{/if}}
+      </div>
+
+    <div style="padding-bottom: 30px">
+      <div style="
+            font-family: lato, Helvetica Neue, Helvetica, Arial, sans-serif;
+            line-height: 28px;
+            font-size: 16px;
+            line-height: 24px;
+            color: #a7adb5;
+            display: block;
+            text-align: center;
+            width: 80%;
+            margin: auto;
+            padding: 2%;
+          ">
+
+      </div>
+      <footer style="background-color: #f2f2f2; color: #A7ADB5;text-align: center; padding: 30px 8%;">
+        <p>Make sure you add this email address <b style="font-style: bold; color: rgb(240,125,0);">({{emailAddress}})</b> to
+          your
+          address book. This way you won't miss a single newsletter.
+        </p>
+        <p style="margin-top: 10px;">
+          Powered By: &nbsp;
+          <a href="#"><img src="https://www.spirehubs.com/_next/image?url=%2Fimages%2Fspirehub-logo.png&w=256&q=75"
+              alt="" style="width: 90px;height: 28px;vertical-align: middle;"></a>
+        </p>
+
+      </footer>
+    </div>
+  </div>
+</body>
+
+</html>

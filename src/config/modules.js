@@ -1,0 +1,51 @@
+export const modules = [
+  {
+    moduleName: "Role",
+    read: "Role-read",
+    write: "Role-write",
+    all: "Role-all",
+    global: "Role-global",
+    note: "",
+  },
+  {
+    moduleName: "Department",
+    read: "Department-read",
+    write: "Department-write",
+    all: "Department-all",
+    global: "Department-global",
+    note: "",
+  },
+  {
+    moduleName: "YachtOwner",
+    read: "YachtOwner-read",
+    write: "YachtOwner-write",
+    all: "YachtOwner-all",
+    global: "YachtOwner-global",
+    note: "",
+  },
+  {
+    moduleName: "Staff",
+    read: "Staff-read",
+    write: "Staff-write",
+    all: "Staff-all",
+    global: "Staff-global",
+    note: "",
+  },
+  {
+    moduleName: "ServiceRequest",
+    read: "ServiceRequest-read",
+    write: "ServiceRequest-write",
+    all: "ServiceRequest-all",
+    global: "ServiceRequest-global",
+    note: "",
+  },
+  {
+    moduleName: "Location",
+    read: "Location-read",
+    write: "Location-write",
+    all: "Location-all",
+    global: "Location-global",
+    note: "",
+  },
+
+];
