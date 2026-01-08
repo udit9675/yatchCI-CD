@@ -1,3 +1,5 @@
+
+
 export default function formatDate() {
   var d = new Date(),
     month = "" + (d.getMonth() + 1),
